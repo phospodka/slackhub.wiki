@@ -8,6 +8,7 @@
 * `enable channel ([\w-]+) (all|label|mention|pr)` - Enable notifications selectively or for all while preserving settings. e.g. `enable channel C012345 mention`
 * `enable channel ([\w-]+) repo ([\w-]+) (all|label|maintainer|mention|pr)` - Enable notifications on a repo selectively or for all while preserving settings. e.g. `enable channel C012345 mention`
 * `list channel ([\w-]+) (all|enabled|label|mention|repo|username)` - List stored details for a channel. e.g. `list channel C012345 all`
+* `remove admin (.*)` - Remove user by slack id from the list of admins. e.g. `remove admin U056789` 
 * `remove channel ([\w-]+) (label|mention) (.+)` - Remove subscriptions of a label, or mention to a channel. e.g. `remove channel C012345 mention username`
 * `remove channel ([\w-]+) repo ([\w-]+) (label|mention) (.+)` - Remove subscriptions of a label, or mention from a repository. e.g. `remove channel C012345 repo slackhub mention username`
 * `remove channel ([\w-]+) repo ([\w-]+)$` - Remove subscription to a repository. e.g. `remove channel C012345 repo slackhub`
