@@ -5,6 +5,7 @@ Plan
 
 There are a number of items I'd like to do.
 
+* add list users / channels for admins
 * add better logging
 * tests ;_;
 * figure out how to make this installable
