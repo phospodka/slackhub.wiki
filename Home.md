@@ -10,7 +10,6 @@ There are a number of items I'd like to do.
 * figure out how to make this installable
 * move github messages to templates
 * metrics
-* setup for first admin
 * provide docker container
 * convert from bot to app in slack
 * provide wiki
