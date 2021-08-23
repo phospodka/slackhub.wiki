@@ -1,3 +1,7 @@
+## Setup Commands
+* `init` - should be run immediately after installation to add the first admin user. Can additionally be run if all admin users have been removed.
+
+
 ## Admin Commands
 * `add admin (.*)` - Add user by slack id to the list of admins. e.g. `add admin U056789`
 * `add channel ([\w-]+) (label|mention) (.+)` - Add subscriptions of a label, or mention to a channel. e.g. `add channel C012345 mention username`
